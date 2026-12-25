@@ -41,6 +41,16 @@
    ```bash
    adb install -r quest_mr_nexus/Builds/ProjectNyx_WiredNexus_v1.0.apk
    ```
+## 📖 Engineering Chronicles / Crónicas Técnicas del Taller
 
+**[ES]** Documentación paso a paso del desarrollo en **[El Taller de la Gatita Tech (Bytes & Zarpas)](https://eltallerdelagatatech.blogspot.com/)**.  
+**[EN]** Step-by-step engineering write-ups published on **[El Taller de la Gatita Tech (Bytes & Zarpas)](https://eltallerdelagatatech.blogspot.com/)**.
+
+- **[Part 1 / Parte 1 — Meta Quest 3S & Unity 6 a 90 FPS](https://eltallerdelagatatech.blogspot.com/2026/11/10-dias-en-la-trinchera-del-meta-global.html)**
+- **[Part 2 / Parte 2 — BMAX + Ollama Llama 3.2 3B Fallback](https://eltallerdelagatatech.blogspot.com/2026/11/cuando-la-nube-cae-en-pleno-hackathon.html)**
+- **[Part 3 / Parte 3 — Radio Chipset 24/7 & Audio Ducking en VR](https://eltallerdelagatatech.blogspot.com/2026/11/de-la-pared-del-salon-al-bulevar.html)**
+- **[Homelab Bare-Metal — LGM-OS & AMD Ryzen 7 (BMAX B8A Pro)](https://eltallerdelagatatech.blogspot.com/2026/11/montando-nuestro-homelab-con-lgm-os-y.html)**
+- **[Workshop Hub / Portada del Blog — Bytes & Zarpas](https://eltallerdelagatatech.blogspot.com/)**
+---
 ---
 *Created and developed by Raquel D. Torres (El taller de la gatita tech) - 2026*
